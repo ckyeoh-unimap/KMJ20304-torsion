@@ -86,7 +86,7 @@ Note: You are asked to calculate the max shear stress in the shaft.
 <!-- .slide: data-auto-animate -->
 Torsion formula
 
-$\frac{tau}{r}=\frac{T}{J}$
+$\frac{\tau}{r}=\frac{T}{J}$
 
 Note: We need to calculate tau the maximum stress which is usually at the outer surface of the shaft.
 ---
@@ -95,18 +95,36 @@ Torsion formula
 
 $\frac{\tau}{r}=\frac{T}{J}$
 
-r=102 mm
+D=2r=102 mm
 
-Note: We were given r is 102 mm.
+Note: We were given diameter is 102 mm. Which means the radius is half of that or 51 mm.
 ---
 <!-- .slide: data-auto-animate -->
 Torsion formula
 
 $\frac{\tau}{r}=\frac{T}{J}$
 
-$J=\frac{\pi D^2}{32}$
+$J=\frac{\pi D^4}{32}$
 
-Note: We still need to calculate J.
+Note: We still need to calculate J. But we already have the value of D
+---
+<!-- .slide: data-auto-animate -->
+Torsion formula
+
+$\frac{\tau}{r}=\frac{T}{J}$
+
+$\tau=\frac{Tr}{J}=\frac{T \frac{D}{2} }{\frac{\pi D^4}{32}}=\frac{16T}{\pi D^3}$
+
+Note: We substitute in what we know. 
+---
+<!-- .slide: data-auto-animate -->
+Torsion formula
+
+$\tau=\frac{Tr}{J}=\frac{T \frac{D}{2} }{\frac{\pi D^4}{32}}=\frac{16T}{\pi D^3}$
+
+$\tau=\frac{16\times8682}{\pi \times \left( 102\times10^{-3} \right )^3}$
+
+Note: And we obtain a value of  
 ---
 <!-- .slide: data-auto-animate -->
 ## Thank you! 
